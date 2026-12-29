@@ -1,3 +1,5 @@
+> **📦 This project has moved.** It now lives in the [hospital-management-system](https://github.com/neerajSharma94/hospital-management-system) monorepo (`apps/web`), rewritten in TypeScript with tests, CI and Docker. This repository is archived.
+
 # 🏥 Hospital Management System: Frontend
 
 A React dashboard for a hospital management system. Each role (admin, hospital admin, doctor, nurse) gets its own views for managing staff, registering patients, recording vitals and viewing patient health trends.
